@@ -1,1 +1,143 @@
 
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ariweb</title>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<style>
+
+body{
+font-family: 'Comic Sans MS', cursive;
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb);
+background-size:400% 400%;
+animation:bgmove 10s infinite alternate;
+}
+
+@keyframes bgmove{
+0%{background-position:left}
+100%{background-position:right}
+}
+
+.card{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+button{
+padding:12px 25px;
+font-size:16px;
+border:none;
+border-radius:12px;
+cursor:pointer;
+background:#ff6b81;
+color:white;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Halo mbak aniiiiii👋</h1>
+<p></p>
+
+<button onclick="mulai()">Klik dulu dong mbak 😆</button>
+
+</div>
+
+<script>
+
+function mulai(){
+
+Swal.fire(
+"Halo mbak aniiiii 😁",
+"Aku punya beberapa tebak-tebakan buat sameaan..."
+).then(()=>tanya1())
+
+}
+
+function tanya1(){
+
+Swal.fire(
+"Tebak ya 🤔",
+"Awan, awan apa yang bikin aku senang?"
+).then(()=>{
+
+Swal.fire(
+"Jawabannya...",
+"Awanna be with you.😆"
+).then(()=>tanya2())
+
+})
+
+}
+
+function tanya2(){
+
+Swal.fire(
+"Tebak lagi 😝",
+"Tinta apa yang nggak bisa luntur?"
+).then(()=>{
+
+Swal.fire(
+"Jawabannya...",
+"Cintaku padamuu🤣"
+).then(()=>tanya3())
+
+})
+
+}
+
+function tanya3(){
+
+Swal.fire(
+"Ada lagi nih 🤭",
+"Micin apa yang rasanya manis??"
+).then(()=>{
+
+Swal.fire(
+"Jawabannya...",
+"MIN CINTA YOU 😝"
+).then(()=>ending())
+
+})
+
+}
+
+function ending(){
+
+Swal.fire(
+"Hahah semangat mbak buat refreesh",
+"biar gak bosen seru serua hihi. next tak buatin lagiii heheh🤣😊"
+)
+
+}
+
+</script>
+
+</body>
+
+</html>
